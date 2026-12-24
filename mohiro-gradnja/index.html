@@ -463,7 +463,7 @@
       <li><a href="#o-nama">O nama</a></li>
       <li><a href="#radovi">Radovi</a></li>
       <li><a href="#kontakt">Kontakt</a></li>
-      <li><a href="#kontakt" class="btn btn-primary nav-cta">Zatražite procenu</a></li>
+      <li><a href="#prijava" class="btn btn-primary nav-cta">Zatražite procenu</a></li>
     </ul>
   </div>
 </header>
@@ -473,31 +473,104 @@
 <section class="hero">
   <div class="container hero-grid">
     <div class="reveal">
-      <span class="eyebrow">MOHIRO gradnja · izgradnja kuća i vikendica</span>
-      <h1>Kuća koju planirate godinama zaslužuje <em>majstore kojima verujete.</em></h1>
-      <p>Gradimo porodične kuće, vikendice i stambene objekte. Kažemo vam unapred šta košta, koliko traje i ko radi na vašem placu. Onda to i ispoštujemo.</p>
+      <span class="eyebrow">Kuće · Vikendice · Garaže · Ograde</span>
+      <h1>Planirate gradnju? Pošaljite podatke i dobijte <em>okvirnu procenu.</em></h1>
+      <p>Popunite tri kratka koraka: šta gradite, gde i kada. Pozovemo vas, razgovaramo o detaljima i dogovorimo izlazak na teren.</p>
       <div class="hero-actions">
-        <a href="https://www.instagram.com/mohiro.gradnja/" target="_blank" rel="noopener" class="btn btn-primary">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
-          Pogledajte naše radove na Instagramu
+        <a href="tel:+381611490145" class="btn btn-primary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          Pozovite 061 149 0145
         </a>
-        <a href="#kontakt" class="btn btn-ghost">Pošaljite upit</a>
+        <a href="https://www.instagram.com/mohiro.gradnja/" target="_blank" rel="noopener" class="btn btn-ghost">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          Radovi na Instagramu
+        </a>
       </div>
       <div class="hero-note">
-        <span>Od temelja do ključa</span>
-        <span>Pisani dogovor</span>
-        <span>Jedna osoba za sva pitanja</span>
+        <span>Od temeljne ploče do fasade</span>
+        <span>Pisani dogovor pre početka</span>
+        <span>Ponedeljak do subota, 7 do 17 h</span>
       </div>
     </div>
-    <div class="hero-visual reveal">
-      <video class="hero-media" autoplay muted loop playsinline preload="auto" poster="assets/video/betoniranje-hero.jpg" aria-label="Betoniranje temeljne ploče na našem gradilištu">
-        <source src="assets/video/betoniranje-hero.mp4" type="video/mp4">
-      </video>
-      <div class="hero-tag">
-        <div>
-          <strong>Betoniranje temeljne ploče</strong>
-          <small>Snimak sa našeg gradilišta</small>
+
+    <div class="lp-card reveal" id="prijava">
+      <form id="leadForm" action="https://formspree.io/f/xeakpyyj" method="POST" novalidate>
+        <input type="hidden" name="_subject" value="Nova prijava sa sajta MOHIRO gradnja">
+        <input type="hidden" name="izvor" id="izvor" value="">
+        <div class="lp-top">
+          <h2>Prijava za procenu</h2>
+          <span class="lp-count" id="stepCount">Korak 1 od 3</span>
         </div>
+        <div class="lp-progress" aria-hidden="true"><i id="bar"></i></div>
+
+        <fieldset class="lp-step active">
+          <legend class="lp-q">Šta gradite?</legend>
+          <div class="lp-choices">
+            <label class="lp-choice"><input type="radio" name="objekat" value="Kuća" required><span>Kuća</span></label>
+            <label class="lp-choice"><input type="radio" name="objekat" value="Vikendica"><span>Vikendica</span></label>
+            <label class="lp-choice"><input type="radio" name="objekat" value="Garaža"><span>Garaža</span></label>
+            <label class="lp-choice"><input type="radio" name="objekat" value="Ograda"><span>Ograda</span></label>
+            <label class="lp-choice"><input type="radio" name="objekat" value="Samo grubi radovi"><span>Samo grubi radovi</span></label>
+            <label class="lp-choice"><input type="radio" name="objekat" value="Nešto drugo"><span>Nešto drugo</span></label>
+          </div>
+          <span class="lp-q">Dokle ste stigli?</span>
+          <div class="lp-choices">
+            <label class="lp-choice"><input type="radio" name="faza" value="Imam projekat i dozvolu" required><span>Imam projekat i dozvolu</span></label>
+            <label class="lp-choice"><input type="radio" name="faza" value="Projekat je u izradi"><span>Projekat je u izradi</span></label>
+            <label class="lp-choice"><input type="radio" name="faza" value="Imam plac, nemam projekat"><span>Imam plac, nemam projekat</span></label>
+            <label class="lp-choice"><input type="radio" name="faza" value="Tek razmišljam"><span>Tek razmišljam</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="lp-step">
+          <legend class="lp-q">Kada biste želeli da počnete?</legend>
+          <div class="lp-choices">
+            <label class="lp-choice"><input type="radio" name="pocetak" value="Što pre" required><span>Što pre</span></label>
+            <label class="lp-choice"><input type="radio" name="pocetak" value="Za 1 do 3 meseca"><span>Za 1 do 3 meseca</span></label>
+            <label class="lp-choice"><input type="radio" name="pocetak" value="Za 3 do 6 meseci"><span>Za 3 do 6 meseci</span></label>
+            <label class="lp-choice"><input type="radio" name="pocetak" value="Kasnije"><span>Kasnije</span></label>
+          </div>
+          <div class="lp-row2">
+            <div class="lp-field">
+              <label for="lokacija">Mesto gradnje</label>
+              <input type="text" id="lokacija" name="lokacija" placeholder="npr. Obrenovac" required autocomplete="address-level2">
+            </div>
+            <div class="lp-field">
+              <label for="velicina">Kvadratura ili dužina ograde</label>
+              <input type="text" id="velicina" name="velicina" placeholder="npr. 120 m² ili 40 m">
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="lp-step">
+          <legend class="lp-q">Gde da vas pozovemo?</legend>
+          <div class="lp-field">
+            <label for="ime">Ime i prezime</label>
+            <input type="text" id="ime" name="ime" placeholder="Vaše ime" required autocomplete="name">
+          </div>
+          <div class="lp-field">
+            <label for="telefon">Broj telefona</label>
+            <input type="tel" id="telefon" name="telefon" placeholder="06x xxx xxxx" required autocomplete="tel" inputmode="tel">
+          </div>
+          <div class="lp-field">
+            <label for="poruka">Napomena <span class="lp-opt">(nije obavezno)</span></label>
+            <textarea id="poruka" name="poruka" placeholder="Spratnost, materijal, šta je već urađeno, kada ste dostupni za poziv..."></textarea>
+          </div>
+        </fieldset>
+
+        <div class="lp-nav">
+          <button type="button" class="lp-back" id="back" hidden>Nazad</button>
+          <button type="button" class="btn btn-primary" id="next">Dalje</button>
+        </div>
+        <div class="lp-err" id="err" role="alert"></div>
+        <div class="lp-privacy">Podatke koristimo samo da vam se javimo povodom gradnje. Ne prosleđujemo ih nikome.</div>
+      </form>
+
+      <div class="lp-done" id="done" role="status">
+        <div class="lp-ok"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <h2>Prijava je stigla.</h2>
+        <div class="lp-done-text">Javićemo vam se što je pre moguće, sa broja 061 149 0145. Ako vam je hitno, pozovite nas.</div>
+        <a href="tel:+381611490145" class="btn btn-ghost">Pozovi 061 149 0145</a>
       </div>
     </div>
   </div>
@@ -814,59 +887,46 @@
   </div>
 </section>
 
+<!-- PITANJA -->
+<section class="lp-faq-sec" id="pitanja">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow">Pitanja</span>
+      <h2 class="section-title">Pre nego što pošaljete prijavu</h2>
+    </div>
+    <div class="lp-faq reveal">
+      <details><summary>Da li dolazite i u moje mesto?</summary><p>Radimo širom Srbije. Napišite mesto gradnje u prijavi, pa vam pri pozivu kažemo da li i kada možemo da dođemo.</p></details>
+      <details><summary>Koliko košta kvadrat?</summary><p>Zavisi od objekta, materijala i faze do koje gradimo. Okvirnu cifru dobijate već u prvom razgovoru, a tačnu u pisanoj ponudi posle izlaska na teren.</p></details>
+      <details><summary>Mogu li da vas angažujem samo za grubu fazu?</summary><p>Možete. Radimo i ceo objekat i pojedine faze: temelj, zidove, ploču, krov ili fasadu.</p></details>
+      <details><summary>Nemam još projekat. Da li ima smisla da se javim?</summary><p>Ima. Možemo da razgovaramo o tome šta planirate i šta je potrebno pre početka gradnje, pa ćete znati sledeći korak.</p></details>
+      <details><summary>Šta se dešava sa mojim podacima?</summary><p>Prijava stiže samo nama. Koristimo je da vas pozovemo povodom gradnje i ne šaljemo je nikom drugom.</p></details>
+    </div>
+  </div>
+</section>
+
 <!-- KONTAKT -->
 <section id="kontakt">
   <div class="container contact-grid">
     <div class="contact-info reveal">
       <span class="eyebrow">Kontakt</span>
-      <h2 class="section-title">Planirate gradnju? Pošaljite nam detalje.</h2>
-      <p>Napišite nam šta gradite, gde i otprilike kada biste želeli da počnete. Javićemo vam se što je pre moguće da se dogovorimo oko sledećeg koraka.</p>
+      <h2 class="section-title">Lakše vam je da pozovete?</h2>
+      <p>Javite se direktno ili popunite prijavu na vrhu stranice. Javićemo vam se što je pre moguće da se dogovorimo oko sledećeg koraka.</p>
       <ul class="contact-list">
         <li><span>Telefon</span><a href="tel:+381611490145">061 149 0145</a></li>
-        <li><span>Email</span>mohiro.gradnja@gmail.com</li>
+        <li><span>Email</span><a href="mailto:mohiro.gradnja@gmail.com">mohiro.gradnja@gmail.com</a></li>
         <li><span>Radimo</span>Ponedeljak do subota, 7 do 17 h</li>
       </ul>
     </div>
 
     <div class="reveal">
-      <form class="form-card" action="https://formspree.io/f/xeakpyyj" method="POST">
-        <div class="form-row">
-          <div class="field">
-            <label for="ime">Ime</label>
-            <input type="text" id="ime" name="ime" placeholder="Vaše ime" required autocomplete="name">
-          </div>
-          <div class="field">
-            <label for="telefon">Broj telefona</label>
-            <input type="tel" id="telefon" name="telefon" placeholder="06x xxx xxxx" required autocomplete="tel">
-          </div>
+      <div class="lp-callbox">
+        <strong>Pozovite nas</strong>
+        <div class="lp-callbox-text">Najbrže je telefonom, ponedeljak do subota od 7 do 17 h.</div>
+        <div class="lp-callbox-actions">
+          <a href="tel:+381611490145" class="btn btn-primary">061 149 0145</a>
+          <a href="#prijava" class="btn btn-ghost">Popuni prijavu</a>
         </div>
-        <div class="form-row">
-          <div class="field">
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" placeholder="ime@primer.rs" autocomplete="email">
-          </div>
-          <div class="field">
-            <label for="vrsta">Vrsta objekta</label>
-            <select id="vrsta" name="vrsta_objekta" required>
-              <option value="" disabled selected>Izaberite</option>
-              <option value="Kuća">Kuća</option>
-              <option value="Vikendica">Vikendica</option>
-              <option value="Ostalo">Ostalo</option>
-            </select>
-          </div>
-        </div>
-        <div class="field">
-          <label for="lokacija">Lokacija</label>
-          <input type="text" id="lokacija" name="lokacija" placeholder="Mesto ili opština gde se gradi">
-        </div>
-        <div class="field">
-          <label for="poruka">Poruka</label>
-          <textarea id="poruka" name="poruka" placeholder="Kvadratura, da li imate projekat, kada biste želeli da počnete..."></textarea>
-        </div>
-        <input type="hidden" name="_subject" value="Novi upit sa sajta MOHIRO gradnja">
-        <button type="submit" class="btn btn-primary">Pošaljite upit</button>
-        <p class="form-small">Vaše podatke koristimo samo da bismo vam odgovorili.</p>
-      </form>
+      </div>
 
       <div class="ig-box">
         <div>
@@ -958,6 +1018,62 @@
     window.addEventListener('load', () => setTimeout(hide, 3200));
     setTimeout(hide, 7000); // rezerva ako se neki spoljni fajl sporo učitava
   })();
+</script>
+<div class="lp-callbar">
+  <a href="tel:+381611490145" class="btn btn-ghost">Pozovi</a>
+  <a href="#prijava" class="btn btn-primary">Prijava za procenu</a>
+</div>
+
+<script>
+// Prijava u tri koraka
+(function(){
+  const form = document.getElementById('leadForm');
+  if (!form) return;
+  const p = new URLSearchParams(location.search);
+  document.getElementById('izvor').value = ['utm_source','utm_campaign','utm_content'].map(k => p.get(k)).filter(Boolean).join(' / ') || 'sajt';
+  const steps = [...form.querySelectorAll('.lp-step')];
+  const next = document.getElementById('next'), back = document.getElementById('back');
+  const bar = document.getElementById('bar'), count = document.getElementById('stepCount'), err = document.getElementById('err');
+  let cur = 0;
+  function show(i){
+    steps.forEach((s, k) => s.classList.toggle('active', k === i));
+    cur = i;
+    bar.style.width = ((i + 1) / steps.length * 100) + '%';
+    count.textContent = 'Korak ' + (i + 1) + ' od ' + steps.length;
+    back.hidden = i === 0;
+    next.textContent = i === steps.length - 1 ? 'Pošalji prijavu' : 'Dalje';
+    err.textContent = '';
+  }
+  function check(step){
+    const groups = new Set([...step.querySelectorAll('input[type=radio][required]')].map(r => r.name));
+    for (const g of groups) if (!step.querySelector('input[name="' + g + '"]:checked')) return 'Izaberite jednu od ponuđenih opcija.';
+    for (const f of step.querySelectorAll('input[required]:not([type=radio])')) {
+      if (!f.value.trim()) { f.focus(); return 'Popunite polje: ' + f.previousElementSibling.textContent + '.'; }
+    }
+    const tel = step.querySelector('#telefon');
+    if (tel && tel.value.replace(/\D/g, '').length < 8) { tel.focus(); return 'Proverite broj telefona.'; }
+    return '';
+  }
+  steps[0].addEventListener('change', () => { if (!check(steps[0])) setTimeout(() => show(1), 250); });
+  back.addEventListener('click', () => show(cur - 1));
+  next.addEventListener('click', async () => {
+    const m = check(steps[cur]);
+    if (m) { err.textContent = m; return; }
+    if (cur < steps.length - 1) { show(cur + 1); return; }
+    next.disabled = true; next.textContent = 'Šaljem...';
+    try {
+      const r = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+      if (!r.ok) throw new Error(r.status);
+      form.hidden = true;
+      document.getElementById('done').classList.add('show');
+      if (window.fbq) fbq('track', 'Lead');
+    } catch (e) {
+      err.textContent = 'Prijava nije poslata. Pokušajte ponovo ili nas pozovite na 061 149 0145.';
+      next.disabled = false; next.textContent = 'Pošalji prijavu';
+    }
+  });
+  show(0);
+})();
 </script>
 </body>
 </html>
