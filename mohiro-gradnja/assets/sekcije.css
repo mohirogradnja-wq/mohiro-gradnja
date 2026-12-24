@@ -45,3 +45,66 @@ button.card-img:focus-visible{outline:3px solid var(--clay);outline-offset:-3px}
   .lb-prev{left:calc(50% - 64px)}.lb-next{right:calc(50% - 64px)}
   .lb img{max-height:72vh}
 }
+
+/* MOHIRO gradnja: prijava za procenu na početnoj */
+.hero-grid{align-items:start}
+.lp-card{position:relative;background:var(--white);border:1px solid var(--line);border-radius:20px;padding:32px;box-shadow:0 24px 60px -30px rgba(21,20,18,.35)}
+.lp-card form{margin:0}
+.lp-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.lp-top h2{font-size:24px;margin:0}
+.lp-count{font-size:14px;color:var(--muted);white-space:nowrap}
+.lp-progress{height:4px;background:var(--sand);border-radius:4px;margin:14px 0 24px;overflow:hidden}
+.lp-progress i{display:block;height:100%;width:33.3%;background:var(--gold);transition:width .35s ease}
+.lp-step{display:none;border:0;margin:0;padding:0;min-width:0}
+.lp-step.active{display:block;animation:lpIn .35s ease}
+@keyframes lpIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.lp-q{display:block;font-weight:600;font-size:16px;color:var(--brown-dark);margin:0 0 12px;padding:0}
+.lp-choices{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:22px}
+.lp-choice{position:relative;margin:0}
+.lp-choice input{position:absolute;opacity:0;pointer-events:none}
+.lp-choice span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:52px;padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--cream);font-size:15px;font-weight:500;line-height:1.3;cursor:pointer;transition:border-color .15s,background .15s,color .15s}
+.lp-choice span:hover{border-color:var(--gold)}
+.lp-choice input:checked + span{border-color:var(--brown-dark);background:var(--brown-dark);color:var(--cream)}
+.lp-choice input:focus-visible + span{outline:3px solid var(--gold);outline-offset:2px}
+.lp-field{margin-bottom:16px}
+.lp-field label{display:block;font-size:14px;font-weight:600;color:var(--brown-dark);margin-bottom:6px}
+.lp-opt{font-weight:400;color:var(--muted)}
+.lp-field input,.lp-field textarea{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--cream);color:var(--text)}
+.lp-field input:focus,.lp-field textarea:focus{outline:none;border-color:var(--gold);background:#fff}
+.lp-field textarea{min-height:92px;resize:vertical}
+.lp-row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.lp-nav{display:flex;gap:12px;align-items:center;margin-top:4px}
+.lp-nav .btn{margin-left:auto}
+.lp-back{background:none;border:0;font:inherit;color:var(--muted);cursor:pointer;padding:8px 0;text-decoration:underline;text-underline-offset:3px}
+.lp-err{color:#a33a24;font-size:14px;min-height:20px;margin-top:10px}
+.lp-privacy{font-size:13px;color:var(--muted);margin-top:10px;line-height:1.5}
+.lp-done{display:none;text-align:center;padding:30px 6px}
+.lp-done.show{display:block;animation:lpIn .35s ease}
+.lp-ok{width:60px;height:60px;border-radius:50%;background:var(--brown-dark);color:var(--gold);display:grid;place-items:center;margin:0 auto 18px}
+.lp-done h2{font-size:26px;margin-bottom:10px}
+.lp-done-text{color:var(--muted);max-width:380px;margin:0 auto 20px}
+
+.lp-faq-sec{background:var(--white);border-top:1px solid var(--line)}
+.lp-faq{max-width:820px;margin-top:20px}
+.lp-faq details{border-bottom:1px solid var(--line);padding:20px 0}
+.lp-faq summary{cursor:pointer;font-weight:600;font-size:18px;color:var(--brown-dark);list-style:none;display:flex;justify-content:space-between;gap:20px}
+.lp-faq summary::-webkit-details-marker{display:none}
+.lp-faq summary::after{content:"+";font-size:24px;line-height:1;color:var(--clay);transition:transform .2s}
+.lp-faq details[open] summary::after{transform:rotate(45deg)}
+.lp-faq details p{color:var(--muted);margin-top:12px;max-width:680px}
+
+.lp-callbox{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:34px;margin-bottom:18px}
+.lp-callbox strong{display:block;font-family:"Lato",sans-serif;font-size:24px;color:var(--brown-dark);margin-bottom:6px}
+.lp-callbox-text{color:var(--muted);margin-bottom:20px}
+.lp-callbox-actions{display:flex;gap:12px;flex-wrap:wrap}
+
+.lp-callbar{display:none}
+@media (max-width:640px){
+  .lp-card{padding:24px 18px;border-radius:18px}
+  .lp-row2{grid-template-columns:1fr}
+  .lp-callbox{padding:26px 20px}
+  body{padding-bottom:76px}
+  .lp-callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(245,242,236,.96);border-top:1px solid var(--line);backdrop-filter:blur(10px)}
+  .lp-callbar .btn{flex:1;justify-content:center;padding:13px 10px;font-size:15px}
+}
+@media (prefers-reduced-motion:reduce){.lp-step.active,.lp-done.show{animation:none}}
